@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+}
+ 
+body {
+  color: #000000;
+  font-size: 16px;
+  text-transform: uppercase;
+}
+
+.clearfix::after {
+  display: block;
+  clear: both;
+  content: "";
+}
+
+.gnav {
+  margin-bottom: 10px;
+  padding: 10px 0;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+/*.gnav {
+  margin-bottom: 10px;
+  padding: 10px 0;
+  border: 1px solid #000000;
+  background: #f9f9f9; /* optional */
+}
+
+.gnav ul {
+  display: flex;
+  justify-content: center;  /* center items, use space-between for spread */
+  gap: 20px;                /* space between links */
+  list-style: none;         /* remove bullets */
+  margin: 0;
+  padding: 0;
+}
+
+.gnav li {
+  /* no float needed anymore */
+}
+
+.gnav a {
+  text-decoration: none;
+  color: #000;
+  padding: 8px 12px;
+  transition: background 0.3s;
+}
+
+.gnav a:hover {
+  background: #ddd;
+  border-radius: 4px;
+}
+*/
+
+
+.header {
+  margin-bottom: 10px;
+}
+
+.logo {
+  float: left;
+  width: 15%;
+  padding: 20px 0;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.tagline {
+  float: right;
+  width: 19%;
+  padding: 20px 0;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.featured-blk {
+  margin-bottom: 20px;
+}
+
+.left-col {
+  float: left;
+  width: 80%;
+  padding: 163px 0;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.right-col {
+  float: right;
+  width: 19%;
+}
+
+.blank-content {
+  margin-bottom: 15px;
+  padding: 100px 0;
+  border: 1px solid #000000;
+}
+
+.client-list {
+  margin-top: 8px;
+}
+
+.client-list li {
+  float: left;
+  width: 30%;
+  margin-right: 5%;
+  padding: 50px 0;
+  border: 1px solid #000000;
+}
+
+.client-list li:nth-child(3n) {
+  margin-right: 0;
+}
+
+.service-list {
+  margin-bottom: 20px;
+}
+
+.service-list li {
+  float: left;
+  width: 32.6%;
+  margin-right: 1%;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.service-list li:nth-child(3n) {
+  margin-right: 0;
+}
+
+.service-list li.col01 {
+  padding: 66px 0;
+}
+
+.service-list li.col02 {
+  padding: 58px 0;
+}
+
+.service-list li.col03 {
+  padding: 50px 0;
+}
+
+.footer {
+  padding: 30px 0;
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.service-list-flex {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.service-list-flex li {
+  width: 32.6%;
+  padding: 30px 0;
+  /*margin-right: 1%;*/
+  border: 1px solid #000000;
+  text-align: center;
+}
+
+.service-list-flex li:nth-child(3n) {
+  /*margin-right: 0;*/
+}
